@@ -1,4 +1,4 @@
-# Hi, I'm Vlad 👋
+# Hi, I'm Vlad-Tudor Igna 👋
 
 I build **local-first, practical software** across **Web, Android, Windows, and P2P Game Modding** — focused on clean architecture, zero unnecessary bloat, and thoughtful user experience.
 
